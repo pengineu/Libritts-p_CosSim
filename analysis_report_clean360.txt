@@ -1,0 +1,57 @@
+=== CLAP Embedding Analysis Report ===
+Total Samples: 32182
+Mean Similarity: 0.4389
+Median Similarity: 0.4415
+Max Similarity: 0.7057
+Min Similarity: 0.0438
+==================================================
+
+=== BEST Matches (Top 20) ===
+Score  | Text Prompt
+--------------------------------------------------
+0.7057 | This is a sound of ask a woman to speak with normal pitch, normal energy and slow talking speed
+0.6969 | This is a sound of let a female speak with high pitch, normal speed and high energy
+0.6965 | This is a sound of ask a woman to speak with normal pitch, normal energy and slow talking speed
+0.6943 | This is a sound of Ask a ordinary woman to talk to me
+0.6917 | This is a sound of Ask a ordinary woman to talk to me
+0.6901 | This is a sound of Ask a woman to speak with a loud voice, normal pitch and normal speaking speed
+0.6892 | This is a sound of ask a woman to speak with normal pitch, normal energy and slow talking speed
+0.6888 | This is a sound of Ask a ordinary woman to talk to me
+0.6874 | This is a sound of Ask a ordinary woman to talk to me
+0.6870 | This is a sound of Ask a woman to speak with a loud voice, normal pitch and normal speaking speed
+0.6865 | This is a sound of Ask a ordinary woman to talk to me
+0.6863 | This is a sound of Ask a ordinary woman to talk to me
+0.6853 | This is a sound of Ask a ordinary woman to talk to me
+0.6836 | This is a sound of ask a woman to speak with normal pitch, normal energy and slow talking speed
+0.6833 | This is a sound of Ask a ordinary woman to talk to me
+0.6821 | This is a sound of Ask a ordinary woman to talk to me
+0.6819 | This is a sound of Ask a ordinary woman to talk to me
+0.6818 | This is a sound of Ask a ordinary woman to talk to me
+0.6816 | This is a sound of let a female speak with high pitch, normal speed and high energy
+0.6797 | This is a sound of Ask a woman to speak with a loud voice, normal pitch and normal speaking speed
+
+==================================================
+
+=== WORST Matches (Bottom 20) ===
+Score  | Text Prompt
+--------------------------------------------------
+0.0438 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.0894 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1273 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1309 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1443 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1484 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1496 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1497 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1549 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1568 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1573 | This is a sound of a low-pitched woman speaks with fast speaking speed and low volume
+0.1574 | This is a sound of ask a female to speak with low pitch, slow speaking speed and low energy
+0.1576 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1580 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1593 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1596 | This is a sound of He speaks quietly, but his speech has a normal pitch and a standard talking speed
+0.1601 | This is a sound of ask a woman to speak with low pitch, normal speed and low energy
+0.1613 | This is a sound of a man speaks slowly with normal volume and high pitch
+0.1636 | This is a sound of ask a low-pitched woman speaks fast with normal volume
+0.1639 | This is a sound of ask a low-pitched woman speaks fast with normal volume

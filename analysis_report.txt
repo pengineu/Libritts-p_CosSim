@@ -1,0 +1,57 @@
+=== CLAP Embedding Analysis Report ===
+Total Samples: 32182
+Mean Similarity: 0.3120
+Median Similarity: 0.3169
+Max Similarity: 0.6765
+Min Similarity: -0.0680
+==================================================
+
+=== BEST Matches (Top 20) ===
+Score  | Text Prompt
+--------------------------------------------------
+0.6765 | Speech audio: A female person speaks slowly and loudly with standard pitch
+0.6755 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6642 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6638 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6626 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6605 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6590 | Speech audio: A female person speaks slowly and loudly with standard pitch
+0.6563 | Speech audio: Ask a woman to speak with a loud voice, normal pitch and normal speaking speed
+0.6546 | Speech audio: let a woman speak with low pitch, normal speed and normal volume
+0.6530 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6494 | Speech audio: ask a low-pitched woman speaks fast with normal volume
+0.6478 | Speech audio: Ask a woman to speak with normal pitch, low volume, and normal speaking speed
+0.6477 | Speech audio: ask a low-pitched woman speaks fast with normal volume
+0.6462 | Speech audio: A female person speaks in high pitch with normal speed and standard volume
+0.6445 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6437 | Speech audio: Ask a woman to speak with a loud voice, normal pitch and normal speaking speed
+0.6436 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6429 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6424 | Speech audio: this woman speaks with normal power, fast talking speed and normal pitch
+0.6410 | Speech audio: A female person speaks slowly and loudly with standard pitch
+
+==================================================
+
+=== WORST Matches (Bottom 20) ===
+Score  | Text Prompt
+--------------------------------------------------
+-0.0680 | Speech audio: Ask a ordinary woman to talk to me
+-0.0674 | Speech audio: Ask a ordinary woman to talk to me
+-0.0646 | Speech audio: let a female speak with high pitch, normal speed and high energy
+-0.0561 | Speech audio: Ask a ordinary woman to talk to me
+-0.0514 | Speech audio: Ask a ordinary woman to talk to me
+-0.0495 | Speech audio: Ask a ordinary woman to talk to me
+-0.0477 | Speech audio: ask a high-pitched man to talk fast with low volume
+-0.0465 | Speech audio: Ask a ordinary woman to talk to me
+-0.0453 | Speech audio: Ask a ordinary woman to talk to me
+-0.0440 | Speech audio: Ask a ordinary woman to talk to me
+-0.0439 | Speech audio: Ask a ordinary woman to talk to me
+-0.0410 | Speech audio: Ask a ordinary woman to talk to me
+-0.0388 | Speech audio: Ask a ordinary woman to talk to me
+-0.0381 | Speech audio: Ask a ordinary woman to talk to me
+-0.0374 | Speech audio: Ask a ordinary woman to talk to me
+-0.0369 | Speech audio: ask a high-pitched man to talk fast with low volume
+-0.0358 | Speech audio: Ask a ordinary woman to talk to me
+-0.0329 | Speech audio: Ask a ordinary woman to talk to me
+-0.0327 | Speech audio: A low-pitched woman speaks loudly with normal speed and high volume
+-0.0314 | Speech audio: Ask a ordinary woman to talk to me
