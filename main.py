@@ -39,7 +39,7 @@ def main():
         # style_prompt + template + speaker_prompt
         texts = [str(x[TEXT_COLUMN_1].split(';')[0]).strip() + TEXT_PREFIX + str(x[TEXT_COLUMN_2]) for x in batch]
 
-        text_inputs = processor.tokenizer(text=texts, padding=True, truncation=True, max_length=77, return_tensors="pt")
+        text_inputs = processor.tokenizer(text=texts, padding=True, truncation=False, return_tensors="pt")
         audio_inputs = processor.feature_extractor(raw_speech=audio_arrays, sampling_rate=48000, padding=True, return_tensors="pt")
 
         return {**text_inputs, **audio_inputs}, texts # 원본 텍스트도 저장하기 위해 반환
